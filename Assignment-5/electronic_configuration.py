@@ -1,4 +1,3 @@
-```python
 # Engineering Chemistry BT-101
 # Assignment 5: Periodic Properties and Electronic Configuration
 # Name: Anshita Kumari
@@ -202,4 +201,4 @@ while True:
 
     else:
         print("Invalid choice! Please select 1, 2 or 3.")
-```
+
